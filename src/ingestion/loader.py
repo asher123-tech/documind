@@ -78,7 +78,9 @@ def load_pdfs_from_directory(data_dir: Path) -> list[PageDocument]:
     if not data_dir.exists():
         raise FileNotFoundError(f"Data directory not found: {data_dir}")
 
-    pdf_files = sorted(data_dir.glob("*.pdf"))
+    pdf_files = sorted(
+        p for p in data_dir.iterdir() if p.is_file() and p.suffix.lower() == ".pdf"
+    )
     all_pages: list[PageDocument] = []
     for pdf_path in pdf_files:
         all_pages.extend(load_pdf_pages(pdf_path))

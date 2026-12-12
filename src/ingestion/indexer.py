@@ -115,7 +115,9 @@ def ingest_directory(
         except Exception:
             pass
 
-    pdf_files = sorted(target_dir.glob("*.pdf"))
+    pdf_files = sorted(
+        p for p in target_dir.iterdir() if p.is_file() and p.suffix.lower() == ".pdf"
+    )
     pages = load_pdfs_from_directory(target_dir)
     chunks = chunk_pages(
         pages,

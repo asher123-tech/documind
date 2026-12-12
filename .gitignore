@@ -20,6 +20,7 @@ env/
 data/*
 !data/.gitkeep
 *.pdf
+*.PDF
 *.zip
 *.pkl
 *.cache
