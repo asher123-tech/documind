@@ -68,7 +68,18 @@ documind/
 
 ## Dataset Instructions (CUAD / Compliance PDFs)
 
-*(Download instructions for 15–20 public contracts from the CUAD dataset / Atticus Project and compliance PDFs will be documented here and used in Stage 2 & Stage 6.)*
+DocuMind uses 15–20 publicly available commercial contracts from the **Contract Understanding Atticus Dataset (CUAD v1)** by The Atticus Project (hosted on [Zenodo](https://zenodo.org/records/4595826)).
+
+1. **Download 18 text-extractable contracts into `data/`:**
+   ```bash
+   python scripts/download_cuad.py --count 18
+   ```
+   *(Or manually place any contract/compliance `.pdf` files in `data/`. All PDFs and `CUAD_v1.zip` are gitignored so large binary files are never committed.)*
+
+2. **Run ingestion (extract pages, chunk, embed, and store in ChromaDB):**
+   ```bash
+   python -m src.ingestion.indexer --reset
+   ```
 
 ## Evaluation Results
 
