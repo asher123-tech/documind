@@ -26,6 +26,7 @@ data/*
 *.cache
 .cache/
 .hf_cache/
+eval/.eval_checkpoint.json
 
 # Vector database & local persistence
 chroma_db/

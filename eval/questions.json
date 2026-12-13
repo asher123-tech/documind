@@ -1,0 +1,522 @@
+[
+  {
+    "id": "q01",
+    "question": "Who are the two parties to the Jacksonville Jaguars Sponsorship Agreement and what is its Execution Date?",
+    "expected_answer": "Jacksonville Jaguars, LLC (Club) and The ARC Group, Inc. (Sponsor, owner and operator of Dick's Wings and Grill), entered into as of November 27, 2017.",
+    "source_doc": "ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement.pdf",
+    "source_page": 1,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Opening paragraph and Recitals on page 1"
+  },
+  {
+    "id": "q02",
+    "question": "When does the Term of the Jacksonville Jaguars Sponsorship Agreement commence?",
+    "expected_answer": "The Term commences as of April 1, 2018.",
+    "source_doc": "ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement.pdf",
+    "source_page": 1,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 1 (Term of Agreement) on page 1"
+  },
+  {
+    "id": "q03",
+    "question": "In the Jacksonville Jaguars Sponsorship Agreement, how many days after receiving an invoice must the Sponsor pay Playoff Payments?",
+    "expected_answer": "Not later than 30 days following Sponsor's receipt of an invoice requesting payment for Playoff Games.",
+    "source_doc": "ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement.pdf",
+    "source_page": 2,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 3(c) on page 2"
+  },
+  {
+    "id": "q04",
+    "question": "How much LED carousel signage display time per quarter does the Sponsor receive in the Jacksonville Jaguars Sponsorship Agreement?",
+    "expected_answer": "Three (3) minutes of real time per quarter of each preseason and regular season Jaguars Home Game (with up to 30 seconds of animated messaging).",
+    "source_doc": "ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement.pdf",
+    "source_page": 3,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Exhibit A, Section 1.a (Carousel Messaging) on page 3"
+  },
+  {
+    "id": "q05",
+    "question": "Which fixed concession stands in EverBank Field is The ARC Group permitted to brand under the Jacksonville Jaguars Sponsorship Agreement?",
+    "expected_answer": "One fixed concession stand in the Bud Light Party Zone and Concession Stand 118 on the Stadium concourse.",
+    "source_doc": "ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement.pdf",
+    "source_page": 4,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Exhibit A, Section 5.a (Branded Concession Stands) on page 4"
+  },
+  {
+    "id": "q06",
+    "question": "Who are the parties to Amendment No. 01 to the Global Maintenance Agreement (ref. DS/C-3957/14), and when was the amendment entered into?",
+    "expected_answer": "Azul Linhas Aereas Brasileiras S/A (AZUL) and Avions de Transport Regional, G.I.E. (ATR), entered into on January 6, 2016.",
+    "source_doc": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement2.pdf",
+    "source_page": 3,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Preamble and parties block on page 3"
+  },
+  {
+    "id": "q07",
+    "question": "How long do the confidentiality obligations in Clause 4 of the Azul–ATR Maintenance Agreement Amendment survive after termination or expiry?",
+    "expected_answer": "Clause 4 survives termination or expiry of the Amendment for a period of five (5) years following the End Date.",
+    "source_doc": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement2.pdf",
+    "source_page": 7,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Clause 4.6 on page 7"
+  },
+  {
+    "id": "q08",
+    "question": "Where must arbitration take place and in what language under the Azul–ATR Maintenance Agreement Amendment?",
+    "expected_answer": "Arbitration takes place in New York, U.S.A., and the proceedings must be conducted in English.",
+    "source_doc": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement2.pdf",
+    "source_page": 7,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Clause 5.2.2 on page 7"
+  },
+  {
+    "id": "q09",
+    "question": "What is the Effective Date of the Intellectual Property Agreement between The Babcock & Wilcox Company and Babcock & Wilcox Enterprises, Inc.?",
+    "expected_answer": "June 26, 2015.",
+    "source_doc": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC..PDF",
+    "source_page": 5,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Opening paragraph on page 5"
+  },
+  {
+    "id": "q10",
+    "question": "In the Babcock & Wilcox Intellectual Property Agreement, which party owns the Nuclear Design Manuals?",
+    "expected_answer": "RemainCo (The Babcock & Wilcox Company) is deemed to own the Nuclear Design Manuals, subject to SpinCo's right to confirm engineering standards numbering.",
+    "source_doc": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC..PDF",
+    "source_page": 17,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 4.4 / Shared Library Materials on page 17"
+  },
+  {
+    "id": "q11",
+    "question": "Which state's substantive laws govern the Babcock & Wilcox Intellectual Property Agreement?",
+    "expected_answer": "The substantive laws of the State of Delaware, without regard to conflicts of law provisions.",
+    "source_doc": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC..PDF",
+    "source_page": 28,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 10.9 (Governing Law) on page 28"
+  },
+  {
+    "id": "q12",
+    "question": "What does Chase Bank pay an Affiliate for under the Chase Affiliate Agreement?",
+    "expected_answer": "Chase pays Affiliate a referral fee (Commission) for each approved credit card account originating from a link on the Affiliate's website.",
+    "source_doc": "CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement.pdf",
+    "source_page": 1,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Introductory paragraph on page 1"
+  },
+  {
+    "id": "q13",
+    "question": "Under the Chase Affiliate Agreement, what is the lowest tier referral fee cap for sub-affiliates?",
+    "expected_answer": "An Affiliate managing a sub-affiliate network may not pay sub-affiliates or other partners higher referral fees than the lowest tier of the public offer ($55.00).",
+    "source_doc": "CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement.pdf",
+    "source_page": 4,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Bullet under Section 2 on page 4"
+  },
+  {
+    "id": "q14",
+    "question": "What is Chase's maximum aggregate liability under the Chase Affiliate Agreement?",
+    "expected_answer": "Chase's aggregate liability shall in no event exceed the total Commissions paid or payable by Chase to Affiliate under the Agreement.",
+    "source_doc": "CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement.pdf",
+    "source_page": 8,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 21 (Limitation of Damages) on page 8"
+  },
+  {
+    "id": "q15",
+    "question": "Who are the parties and what is the Effective Date of the Dova Pharmaceuticals Co-Promotion Agreement?",
+    "expected_answer": "Dova Pharmaceuticals, Inc. and Valeant Pharmaceuticals North America LLC, dated September 26, 2018.",
+    "source_doc": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement.pdf",
+    "source_page": 7,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Preamble on page 7"
+  },
+  {
+    "id": "q16",
+    "question": "Within how many days after the Effective Date must Dova and Valeant form their Joint Steering Committee (JSC)?",
+    "expected_answer": "As soon as practicable, but no later than twenty (20) days after the Effective Date.",
+    "source_doc": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement.pdf",
+    "source_page": 16,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 3.1 (Formation of the JSC) on page 16"
+  },
+  {
+    "id": "q17",
+    "question": "How is 'Control' defined in the Affiliate definition of the Dova Pharmaceuticals Co-Promotion Agreement?",
+    "expected_answer": "Possessing the power to direct management, business, and policies of a person, including through ownership of 50% or more of voting securities or by contract.",
+    "source_doc": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement.pdf",
+    "source_page": 8,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 1.3 (Affiliate definition) on page 8"
+  },
+  {
+    "id": "q18",
+    "question": "In the Fulucai Productions Content Distribution and License Agreement, what is the Licensed Territory and License Term for the film 'Inevitable'?",
+    "expected_answer": "The Licensed Territory is Worldwide and the License Term is 2 years commencing November 15, 2012.",
+    "source_doc": "FulucaiProductionsLtd_20131223_10-Q_EX-10.9_8368347_EX-10.9_Content License Agreement.pdf",
+    "source_page": 1,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Deal Terms table on page 1"
+  },
+  {
+    "id": "q19",
+    "question": "Under the Fulucai Productions Content Distribution and License Agreement, which state's laws govern and where is the agreed venue?",
+    "expected_answer": "Governed by the laws of the State of Florida, with venue in the County of Brevard, Florida.",
+    "source_doc": "FulucaiProductionsLtd_20131223_10-Q_EX-10.9_8368347_EX-10.9_Content License Agreement.pdf",
+    "source_page": 6,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 15 (Governing Law) on page 6"
+  },
+  {
+    "id": "q20",
+    "question": "What is the purpose of the Galera Therapeutics Joint Filing Agreement?",
+    "expected_answer": "The undersigned Blackstone/Clarus entities and Stephen A. Schwarzman agree to the joint filing of Exchange Act Section 13 filings regarding securities of Galera Therapeutics, Inc.",
+    "source_doc": "GALERATHERAPEUTICS,INC_02_14_2020-EX-99.A-JOINT FILING AGREEMENT.PDF",
+    "source_page": 1,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Main paragraph on page 1"
+  },
+  {
+    "id": "q21",
+    "question": "Who signed the Galera Therapeutics Joint Filing Agreement on behalf of the Clarus and Blackstone entities, and what is his title?",
+    "expected_answer": "John G. Finley, Chief Legal Officer.",
+    "source_doc": "GALERATHERAPEUTICS,INC_02_14_2020-EX-99.A-JOINT FILING AGREEMENT.PDF",
+    "source_page": 2,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Signature blocks on page 2"
+  },
+  {
+    "id": "q22",
+    "question": "What are the initial one-time license fee and promotional fee in the Gridiron BioNutrients / NFLA Endorsement Agreement?",
+    "expected_answer": "An initial one-time license fee of $35,000.00 USD payable to NFLA-NC, and a one-time $10,000 USD promotional fee payable to NFLA in four quarterly payments of $2,500 in 2018.",
+    "source_doc": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement.pdf",
+    "source_page": 4,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section Four (Remuneration) A and B on page 4"
+  },
+  {
+    "id": "q23",
+    "question": "In the Gridiron BioNutrients Endorsement Agreement, how much per Unit sold is donated to the NFLA Northern California Chapter, and how many Units equals one 4oz bottle of BlackMP Concentrate?",
+    "expected_answer": "$0.05 per Unit sold; one 4oz bottle of BlackMP Concentrate equals 30 Units.",
+    "source_doc": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement.pdf",
+    "source_page": 4,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section Four.C on page 4"
+  },
+  {
+    "id": "q24",
+    "question": "What are the cure periods for payment defaults versus non-payment defaults in Section Nine of the Gridiron BioNutrients Endorsement Agreement?",
+    "expected_answer": "10 business days after written notice for payment defaults, and 30 days after written notice for non-payment covenant defaults.",
+    "source_doc": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement.pdf",
+    "source_page": 7,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section Nine.A (Default) on page 7"
+  },
+  {
+    "id": "q25",
+    "question": "In the HealthCentral.com Co-Branding Content Agreement, how are Canadian versus U.S. advertising sales divided between MediaLinx and HCI?",
+    "expected_answer": "MediaLinx is entitled to sell advertising and sponsorships on the Co-Branded Site to Canadian advertisers, and HCI is entitled to sell to US advertisers.",
+    "source_doc": "HealthcentralCom_19991108_S-1A_EX-10.27_6623292_EX-10.27_Co-Branding Agreement.pdf",
+    "source_page": 4,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 4 (Advertising) on page 4"
+  },
+  {
+    "id": "q26",
+    "question": "What is the primary URL and initial branding rule for the Co-Branded Site in the HealthCentral.com Co-Branding Content Agreement?",
+    "expected_answer": "The URL remains healthyway.sympatico.ca, and during the first six months from Launch the primary branding remains HealthyWay with a 'Powered By HealthCentral' tagline at roughly 80% of the HealthyWay title font size.",
+    "source_doc": "HealthcentralCom_19991108_S-1A_EX-10.27_6623292_EX-10.27_Co-Branding Agreement.pdf",
+    "source_page": 6,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 10 (Branding & Communications) on page 6"
+  },
+  {
+    "id": "q27",
+    "question": "What is the initial Term of the HealthCentral.com Co-Branding Content Agreement?",
+    "expected_answer": "Two (2) years.",
+    "source_doc": "HealthcentralCom_19991108_S-1A_EX-10.27_6623292_EX-10.27_Co-Branding Agreement.pdf",
+    "source_page": 6,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 11.1 (Term) on page 6"
+  },
+  {
+    "id": "q28",
+    "question": "What software is HotApp International Ltd. retained to help Document Security Systems (DSS) develop under the Outsource Technology Development Agreement?",
+    "expected_answer": "An Android software application to be included as part of DSS's AuthentiGuard Technology suite.",
+    "source_doc": "HfEnterprisesInc_20191223_S-1_EX-10.22_11931299_EX-10.22_Development Agreement.pdf",
+    "source_page": 1,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Recitals on page 1"
+  },
+  {
+    "id": "q29",
+    "question": "Who owns the Technology, Improvements, and derivative works under Section 3 of the DSS / HotApp Outsource Technology Development Agreement?",
+    "expected_answer": "Document Security Systems, Inc. (DSS) owns all right, title, and interest in the Technology, Improvements, Intellectual Property, and all derivative works.",
+    "source_doc": "HfEnterprisesInc_20191223_S-1_EX-10.22_11931299_EX-10.22_Development Agreement.pdf",
+    "source_page": 2,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 3.1 and 3.2 on page 2"
+  },
+  {
+    "id": "q30",
+    "question": "What are the payment terms and monthly late charge in the iMine Corporation / SUNWAI Technology Distributor Agreement?",
+    "expected_answer": "Payment terms are net thirty (30) days in U.S. Dollars, and overdue amounts incur a late charge of 1.5% per month (or the maximum allowed by law).",
+    "source_doc": "ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement.pdf",
+    "source_page": 4,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Sections 6.1 and 6.2 on page 4"
+  },
+  {
+    "id": "q31",
+    "question": "What is the time limit for the Distributor to bring legal actions against iMine Corporation (JRVS) under Section 13.2 of the Distributor Agreement?",
+    "expected_answer": "No action arising out of the Agreement may be brought by the Distributor more than one (1) year after the cause of action has arisen.",
+    "source_doc": "ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement.pdf",
+    "source_page": 7,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 13.2 (Limitation on Actions) on page 7"
+  },
+  {
+    "id": "q32",
+    "question": "What governing law and exclusive court jurisdiction apply to the Morgan Stanley Trademark License Agreement?",
+    "expected_answer": "Governed by the law of the State of New York, with exclusive jurisdiction in the state and federal courts located in New York City.",
+    "source_doc": "MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement.pdf",
+    "source_page": 5,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 9.4 (Governing Law) on page 5"
+  },
+  {
+    "id": "q33",
+    "question": "Under Section 4.4 of the Morgan Stanley Trademark License Agreement, how long after notice of termination of the Investment Advisory Agreement may Licensor terminate the license?",
+    "expected_answer": "Effective upon written notice at any time after 30 days from the date Licensee notifies Licensor that the Investment Advisory Agreement has terminated or is not being renewed.",
+    "source_doc": "MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement.pdf",
+    "source_page": 3,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 4.4 on page 3"
+  },
+  {
+    "id": "q34",
+    "question": "What is the Amendment Date of Amendment #2 to the NETGEAR / Ingram Micro Distribution Agreement, and what was the Effective Date of the original Distributor Agreement?",
+    "expected_answer": "The Amendment Date is October 1, 1996, and the original Distributor Agreement had an Effective Date of March 1, 1996.",
+    "source_doc": "NETGEAR,INC_04_21_2003-EX-10.16- AMENDMENT #2 TO THE DISTRIBUTION AGREEMENT.pdf",
+    "source_page": 1,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Opening paragraphs on page 1"
+  },
+  {
+    "id": "q35",
+    "question": "Who are the franchisor and master franchisee in the Kiosk Concepts / Soupman Master Franchise Agreement?",
+    "expected_answer": "Kiosk Concepts, Inc. (New York corporation) is the franchisor and The Grilled Cheese Truck, Inc. (Nevada corporation) is the master franchisee.",
+    "source_doc": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement1.pdf",
+    "source_page": 6,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Preamble on page 6"
+  },
+  {
+    "id": "q36",
+    "question": "In the Soupman Master Franchise Agreement, what are the late fee and insufficient funds fee, and how many within 12 months trigger termination without cure?",
+    "expected_answer": "Each late report fee and insufficient funds fee is $250, and incurring three (3) such fees within any 12-month period gives the franchisor the right to terminate without opportunity to cure.",
+    "source_doc": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement1.pdf",
+    "source_page": 11,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 4.5 (Late Fee; Insufficient Funds Fee) on page 11"
+  },
+  {
+    "id": "q37",
+    "question": "Where does non-binding mediation take place under Section 17.2.1 of the Soupman Master Franchise Agreement if the parties cannot agree on a location?",
+    "expected_answer": "In Staten Island, New York, conducted by one mediator under the AAA Commercial Mediation Rules.",
+    "source_doc": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement1.pdf",
+    "source_page": 41,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 17.2.1 on page 41"
+  },
+  {
+    "id": "q38",
+    "question": "What is the initial term and renewal option in Section 15(a) of the iShip.com / Mail Boxes Etc. Co-Branding Agreement?",
+    "expected_answer": "The initial term ends on the fifth anniversary of the Effective Date, and MBE may elect to extend for additional two (2)-year Renewal Periods by written notice between 2 and 6 months prior to the end of the term.",
+    "source_doc": "StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement.pdf",
+    "source_page": 13,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 15(a) (Term and Renewal Option) on page 13"
+  },
+  {
+    "id": "q39",
+    "question": "Where is the place of arbitration and under which rules in the iShip.com / Mail Boxes Etc. Co-Branding Agreement?",
+    "expected_answer": "San Diego, California, under the Commercial Arbitration Rules of the American Arbitration Association (AAA).",
+    "source_doc": "StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement.pdf",
+    "source_page": 16,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 18(m) (Arbitration) on page 16"
+  },
+  {
+    "id": "q40",
+    "question": "What is the Maximum Daily Quantity (Dth/Day) and Contract Identification in the Great Lakes Gas Transmission / ANR Pipeline Transportation Service Agreement?",
+    "expected_answer": "The Maximum Daily Quantity is 101,300 Dth/Day and the Contract Identification is FT18150.",
+    "source_doc": "TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement.pdf",
+    "source_page": 1,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Sections 2 and 8 on page 1"
+  },
+  {
+    "id": "q41",
+    "question": "Which state's law and court jurisdiction govern the Pfizer / Upjohn Manufacturing and Supply Agreement?",
+    "expected_answer": "The Law of the State of Delaware, with exclusive jurisdiction in the Court of Chancery of the State of Delaware (or U.S. District Court for the District of Delaware).",
+    "source_doc": "UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement.pdf",
+    "source_page": 76,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 17.3 (Governing Law and Venue) on page 76"
+  },
+  {
+    "id": "q42",
+    "question": "In the Xencor / Boehringer Ingelheim Collaboration Agreement, what governing law and arbitration rules apply, and is the UN CISG included?",
+    "expected_answer": "Governed by the laws of the State of New York, USA (excluding the UN Convention on Contracts for the International Sale of Goods), with ICC arbitration seated in New York, USA conducted in English.",
+    "source_doc": "XENCORINC_10_25_2013-EX-10.24-COLLABORATION AGREEMENT (3).PDF",
+    "source_page": 37,
+    "answerable": true,
+    "verified": false,
+    "evidence_note": "Section 11.6 (Applicable Law and Arbitration) on page 37"
+  },
+  {
+    "id": "u01",
+    "question": "What is the company's annual paid time off (PTO) and parental leave policy for full-time employees?",
+    "expected_answer": "I don't know based on the provided documents.",
+    "source_doc": null,
+    "source_page": null,
+    "answerable": false,
+    "verified": false,
+    "evidence_note": "Unanswerable: employee HR policies are not in the CUAD contract corpus"
+  },
+  {
+    "id": "u02",
+    "question": "What was Pfizer's total annual revenue in fiscal year 2023 according to the contracts?",
+    "expected_answer": "I don't know based on the provided documents.",
+    "source_doc": null,
+    "source_page": null,
+    "answerable": false,
+    "verified": false,
+    "evidence_note": "Unanswerable: 2023 financial results are not present in the 2020 Upjohn agreement"
+  },
+  {
+    "id": "u03",
+    "question": "What GDPR Standard Contractual Clauses module number and EU supervisory authority are specified in the Xencor Collaboration Agreement?",
+    "expected_answer": "I don't know based on the provided documents.",
+    "source_doc": null,
+    "source_page": null,
+    "answerable": false,
+    "verified": false,
+    "evidence_note": "Unanswerable: the 2012/2013 Xencor agreement predates GDPR SCCs"
+  },
+  {
+    "id": "u04",
+    "question": "When did the SOC 2 Type II penetration test occur for iShip.com's shipping platform?",
+    "expected_answer": "I don't know based on the provided documents.",
+    "source_doc": null,
+    "source_page": null,
+    "answerable": false,
+    "verified": false,
+    "evidence_note": "Unanswerable: SOC 2 penetration testing dates are not in the 1999 agreement"
+  },
+  {
+    "id": "u05",
+    "question": "What is the base annual salary and stock option vesting schedule for the CEO of HotApp International Ltd.?",
+    "expected_answer": "I don't know based on the provided documents.",
+    "source_doc": null,
+    "source_page": null,
+    "answerable": false,
+    "verified": false,
+    "evidence_note": "Unanswerable: executive compensation is not in the technology development agreement"
+  },
+  {
+    "id": "u06",
+    "question": "How many hours does HealthCentral.com have to notify HHS under HIPAA after discovering a data breach?",
+    "expected_answer": "I don't know based on the provided documents.",
+    "source_doc": null,
+    "source_page": null,
+    "answerable": false,
+    "verified": false,
+    "evidence_note": "Unanswerable: no HIPAA breach notification timeline is in the co-branding agreement"
+  },
+  {
+    "id": "u07",
+    "question": "What Bitcoin wallet address and private key escrow custodian does iMine Corporation require from SUNWAI Technology?",
+    "expected_answer": "I don't know based on the provided documents.",
+    "source_doc": null,
+    "source_page": null,
+    "evidence_note": "Unanswerable: payments are in U.S. Dollars; no wallet or key escrow exists",
+    "answerable": false,
+    "verified": false
+  },
+  {
+    "id": "u08",
+    "question": "What is the exact street address of the Jacksonville Jaguars' training camp facility in Orlando, Florida?",
+    "expected_answer": "I don't know based on the provided documents.",
+    "source_doc": null,
+    "source_page": null,
+    "answerable": false,
+    "verified": false,
+    "evidence_note": "Unanswerable: only EverBank Field in Jacksonville is mentioned"
+  },
+  {
+    "id": "u09",
+    "question": "Which ISO 27001 certification body audited Morgan Stanley Direct Lending Fund in 2022?",
+    "expected_answer": "I don't know based on the provided documents.",
+    "source_doc": null,
+    "source_page": null,
+    "answerable": false,
+    "verified": false,
+    "evidence_note": "Unanswerable: ISO 27001 audit information is absent from the trademark license"
+  },
+  {
+    "id": "u10",
+    "question": "What carbon-offset fee per flight hour must Azul pay ATR under the Global Maintenance Agreement Amendment?",
+    "expected_answer": "I don't know based on the provided documents.",
+    "source_doc": null,
+    "source_page": null,
+    "answerable": false,
+    "verified": false,
+    "evidence_note": "Unanswerable: no carbon-offset fee exists in the maintenance amendment"
+  }
+]
