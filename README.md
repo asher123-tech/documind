@@ -4,6 +4,8 @@
 
 DocuMind is a retrieval-augmented generation (RAG) system that answers plain-English questions about contract PDFs. Every answer cites the document and page it came from, and when the documents don't support an answer, DocuMind says "I don't know" instead of guessing.
 
+Built by **YOUR NAME**.
+
 ## Demo
 
 | Answer with verified citation | Refusal when unsupported |
@@ -14,54 +16,11 @@ DocuMind is a retrieval-augmented generation (RAG) system that answers plain-Eng
 
 ## Architecture
 
-### System overview
+![DocuMind architecture](docs/architecture.png)
 
-```mermaid
-flowchart LR
-    U["User"] --> UI["Streamlit UI<br/>(ui/app.py)"]
-    UI -->|"HTTP (API_URL)"| API["FastAPI backend<br/>(src/api/app.py)"]
+**Ingestion (`POST /ingest`):** uploaded PDFs are saved to `data/`, text is extracted page by page, split into 800-character chunks with 150 overlap, then embedded with `BAAI/bge-small-en-v1.5` into ChromaDB and indexed for keyword search with BM25.
 
-    API -->|"POST /ingest"| ING["Ingestion pipeline"]
-    API -->|"POST /ask"| RET["Retrieval pipeline"]
-    API -->|"GET /health"| HP["Health check"]
-
-    ING --> DATA[("data/ PDFs")]
-    ING --> CH[("ChromaDB<br/>vector index")]
-    ING --> BM[("BM25 index<br/>bm25_index.pkl")]
-
-    RET --> CH
-    RET --> BM
-    RET --> GEN["Gemini generation<br/>+ citation check"]
-    GEN --> API
-```
-
-### Ingestion flow (`POST /ingest`)
-
-```mermaid
-flowchart LR
-    A["Upload PDFs"] --> B["Save to data/"]
-    B --> C["Extract text<br/>per page"]
-    C --> D["Chunk<br/>800 chars, 150 overlap"]
-    D --> E["Embed with<br/>BAAI/bge-small-en-v1.5"]
-    E --> F[("ChromaDB")]
-    D --> G[("BM25 index")]
-```
-
-### Query flow (`POST /ask`)
-
-```mermaid
-flowchart TD
-    Q["Question + mode + top_k + optional source_filter"] --> V["Vector search<br/>(ChromaDB)"]
-    Q --> K["Keyword search<br/>(BM25)"]
-    V --> H["Hybrid fusion<br/>(reciprocal rank fusion)"]
-    K --> H
-    H --> R["Cross-encoder reranker<br/>ms-marco-MiniLM-L-6-v2"]
-    R --> T{"Top score >=<br/>MIN_CONFIDENCE_SCORE?"}
-    T -- "No" --> X["I don't know based on<br/>the provided documents"]
-    T -- "Yes" --> L["Gemini answers only from<br/>the retrieved passages"]
-    L --> C["Verify citations<br/>[document, page]"]
-    C --> O["Answer + verified citations<br/>+ retrieved passages"]
-```
+**Query (`POST /ask`):** the question runs through vector search and BM25 search, the results are merged with reciprocal rank fusion, and a cross-encoder reranks them. If the top score is below `MIN_CONFIDENCE_SCORE` (0.25), DocuMind answers "I don't know". Otherwise Gemini answers only from the retrieved passages, and the citations are verified against them.
 
 The `mode` field selects how far through this pipeline a question goes: `vector` and `bm25` use a single search, `hybrid` adds fusion, and `hybrid_rerank` (the default) adds the reranker.
 
