@@ -20,7 +20,7 @@ class Settings(BaseSettings):
 
     # LLM
     gemini_api_key: str = ""
-    gemini_model: str = "gemini-3.5-flash-lite"
+    gemini_model: str = "gemini-3.1-flash-lite"
 
     # Embedding & Reranker models
     embedding_model: str = "BAAI/bge-small-en-v1.5"

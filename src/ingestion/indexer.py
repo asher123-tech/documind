@@ -47,6 +47,22 @@ def get_embedding_model(model_name: str | None = None) -> SentenceTransformer:
     return _EMBEDDING_MODEL_CACHE[name]
 
 
+def reset_chroma_collection(
+    chroma_dir: Path | None = None,
+    collection_name: str | None = None,
+) -> None:
+    """Delete and recreate the ChromaDB collection to clear existing chunks."""
+    persist_dir = Path(chroma_dir or settings.chroma_dir)
+    col_name = collection_name or settings.chroma_collection
+    persist_dir.mkdir(parents=True, exist_ok=True)
+    client = chromadb.PersistentClient(path=str(persist_dir))
+    try:
+        client.delete_collection(name=col_name)
+    except Exception:
+        pass
+    client.get_or_create_collection(name=col_name, metadata={"hnsw:space": "cosine"})
+
+
 def get_chroma_collection(
     chroma_dir: Path | None = None,
     collection_name: str | None = None,

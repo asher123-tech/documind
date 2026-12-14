@@ -28,6 +28,7 @@ from src.ingestion.indexer import (
     ingest_directory,
     ingest_single_pdf,
     load_indexed_chunks,
+    reset_chroma_collection,
 )
 from src.retrieval import retrieve
 
@@ -84,8 +85,8 @@ async def ingest(
     saved_names: list[str] = []
 
     if reset:
-        # Clear existing collection before ingesting the newly uploaded batch
-        ingest_directory(data_dir=data_dir, reset=True)
+        # Clear existing collection without re-embedding old files in data/
+        reset_chroma_collection()
 
     for upload in files:
         safe_name = Path(upload.filename or "").name

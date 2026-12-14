@@ -88,6 +88,17 @@ def test_ingest_rejects_non_pdf_and_accepts_pdf_upload(
     # Verify path traversal was stripped
     assert (tmp_path / "contract.pdf").exists()
 
+    # Verify reset=true clears collection via reset_chroma_collection without re-ingesting old files
+    reset_calls = []
+    monkeypatch.setattr("src.api.app.reset_chroma_collection", lambda: reset_calls.append(True))
+    ok_reset = client.post(
+        "/ingest",
+        files=[("files", ("fresh.pdf", pdf_bytes, "application/pdf"))],
+        data={"reset": "true"},
+    )
+    assert ok_reset.status_code == 200
+    assert reset_calls == [True]
+
 
 def test_ask_endpoint_returns_citations_and_retrieved_chunks(
     monkeypatch: pytest.MonkeyPatch,
