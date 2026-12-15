@@ -345,13 +345,18 @@ def plot_results_chart(metrics: list[ModeEvalMetrics], output_path: Path) -> Pat
 
     ax.set_xticks(x)
     ax.set_xticklabels(modes)
-    ax.set_ylim(0.0, 1.15)
+    ax.set_ylim(0.0, 1.12)
     ax.set_ylabel("Score (0.0 – 1.0)")
-    ax.set_title("DocuMind Evaluation by Retrieval Mode")
+    ax.set_title("DocuMind Evaluation by Retrieval Mode", pad=34)
     ax.grid(axis="y", linestyle="--", alpha=0.4)
-    ax.legend(loc="upper right", frameon=True)
+    ax.legend(
+        loc="lower center",
+        bbox_to_anchor=(0.5, 1.01),
+        ncol=n_series,
+        frameon=True,
+    )
     fig.tight_layout()
-    fig.savefig(output_path, dpi=150)
+    fig.savefig(output_path, dpi=150, bbox_inches="tight")
     plt.close(fig)
     return output_path
 
